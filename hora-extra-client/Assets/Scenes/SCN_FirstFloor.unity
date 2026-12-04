@@ -2186,13 +2186,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 68467171}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &68467169 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 68467168}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &68467170 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 68467168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &68467171
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 68467170}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &72307369
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4245,8 +4274,16 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ef1a07d08dfad2646a24425662a04f4b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 869155314}
   m_SourcePrefab: {fileID: 100100000, guid: ef1a07d08dfad2646a24425662a04f4b, type: 3}
+--- !u!1 &162868470 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ef1a07d08dfad2646a24425662a04f4b, type: 3}
+  m_PrefabInstance: {fileID: 162868469}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &164229903
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4861,13 +4898,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 185826052}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &185826050 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 185826049}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &185826051 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 185826049}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &185826052
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185826051}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &189741141
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6823,7 +6889,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.032
+      value: -10.111
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6831,19 +6897,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.634
+      value: 1.479
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.0949769
+      value: 0.06888587
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.99547946
+      value: 0.9976246
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalRotation.z
@@ -6855,7 +6921,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 190.9
+      value: 172.1
       objectReference: {fileID: 0}
     - target: {fileID: 7992629985860295614, guid: 02858d4d16dfc874198537d11046e408, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -8497,9 +8563,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6da06676d6b006146ad5f63b73222928, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ElevatorButton
+  destinos: []
   targetScene: SCN_SecondFloor
   promptUI: {fileID: 1784908792}
-  interactKey: 32
 --- !u!65 &353717736
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11306,9 +11372,7 @@ Transform:
   - {fileID: 1046291205}
   - {fileID: 1447806903}
   - {fileID: 1107281353}
-  - {fileID: 973835187}
   - {fileID: 1472162844}
-  - {fileID: 1656988625}
   - {fileID: 1048100590}
   - {fileID: 981136507}
   - {fileID: 1541259930}
@@ -12850,13 +12914,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 551786444}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &551786442 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 551786441}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &551786443 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 551786441}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &551786444
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 551786443}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &552776823
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14467,13 +14560,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 625443796}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &625443794 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 625443793}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &625443795 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 625443793}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &625443796
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 625443795}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1 &626735899
 GameObject:
   m_ObjectHideFlags: 0
@@ -17163,9 +17285,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e217994d5794d04d851da993cd96bc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SocketManager
-  AutoConnect: 0
-  UseTestToken: 0
-  TestToken: horaextra_dev_test_token_2026
 --- !u!4 &700000052
 Transform:
   m_ObjectHideFlags: 0
@@ -17354,6 +17473,7 @@ MonoBehaviour:
   pingText: {fileID: 700000040}
   logDebug: {fileID: 700000002}
   maxLogLines: 30
+  showLogOnStart: 0
 --- !u!1 &703754576
 GameObject:
   m_ObjectHideFlags: 0
@@ -19715,6 +19835,7 @@ MonoBehaviour:
   _rejectionMessageSeconds: 3
   _depositSound: {fileID: 8300000, guid: a71c4e0f9b2d48a4c8e35f1607d92bb3, type: 3}
   _depositVolume: 1
+  _placedVisuals: []
 --- !u!1 &772000101
 GameObject:
   m_ObjectHideFlags: 0
@@ -19926,6 +20047,7 @@ MonoBehaviour:
   _rejectionMessageSeconds: 3
   _depositSound: {fileID: 8300000, guid: 68ca569d0f769df488b2bf593d0f4ae6, type: 3}
   _depositVolume: 1
+  _placedVisuals: []
 --- !u!1 &774000001
 GameObject:
   m_ObjectHideFlags: 0
@@ -20048,6 +20170,7 @@ MonoBehaviour:
   _rejectionMessageSeconds: 3
   _depositSound: {fileID: 8300000, guid: 4ff3840903d2f57408850cfd4a3c03a9, type: 3}
   _depositVolume: 1
+  _placedVisuals: []
 --- !u!114 &776000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20277,6 +20400,886 @@ MonoBehaviour:
   _prompt: {fileID: 771000001}
   _somLimpeza: {fileID: 8300000, guid: f6b9aa69e4ba3a440bd20d2fbb7d3525, type: 3}
   _volume: 1
+--- !u!65 &778000001
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727708624}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.2, y: 1.6, z: 1.2}
+  m_Center: {x: 0, y: 0.75, z: 0}
+--- !u!114 &778000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727708624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: ferramenta-vassoura
+  _kind: vassoura
+  _isTool: 1
+  _pickupMessage: Aperte [E] para pegar a vassoura
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!114 &778000101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185780720}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-terra-01
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer a terra
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 291397499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-terra-02
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer a terra
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893545738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-terra-03
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer a terra
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246464829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-terra-04
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer a terra
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1354882294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-chips-01
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer os chips
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 531686578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-chips-02
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer os chips
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!114 &778000107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116949255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
+  _itemId: sujeira-chips-03
+  _requiredKind: vassoura
+  _taskType: sweep_floor
+  _slotId: chao
+  _segundosParaLimpar: 1.8
+  _promptMessage: Segure [E] para varrer os chips
+  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
+  _prompt: {fileID: 771000001}
+  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
+  _volume: 1
+--- !u!65 &778000201
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641821104}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 80, y: 80, z: 80}
+  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
+--- !u!114 &778000202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641821104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: lata-01
+  _kind: lata
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a lata
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!65 &778000203
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1126169482}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 80, y: 80, z: 80}
+  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
+--- !u!114 &778000204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1126169482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: lata-02
+  _kind: lata
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a lata
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!65 &778000205
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 504051936}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 80, y: 80, z: 80}
+  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
+--- !u!114 &778000206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 504051936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: lata-03
+  _kind: lata
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a lata
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!65 &778000207
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827919198}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 80, y: 80, z: 80}
+  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
+--- !u!114 &778000208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827919198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: lata-04
+  _kind: lata
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a lata
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!1 &778000300 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1956597881070382525, guid: 5fab3d9a08a16ed429bbc510962997d8, type: 3}
+  m_PrefabInstance: {fileID: 82294523}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &778000301
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000300}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 3.5}
+  m_Center: {x: 0, y: 1.2, z: 0}
+--- !u!114 &778000302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ddd9a14725e16d439b47d9f5e939a28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.TaskDepositPoint
+  _slotId: slot-maquina-vendas
+  _acceptedKind: lata
+  _taskType: return_cans
+  _promptMessage: "Aperte [E] para colocar a lata na m\xE1quina"
+  _prompt: {fileID: 771000001}
+  _rejectionMessageSeconds: 3
+  _depositSound: {fileID: 8300000, guid: 3edd11fad3a2ffc4b9767bdb3f07fc2b, type: 3}
+  _depositVolume: 1
+  _placedVisuals: []
+--- !u!114 &778000303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0701cc895c01c45429936418fcacea4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DepositHighlight
+  _altura: 2.1
+  _tamanho: 0.18
+  _amplitudeSobeDesce: 0.1
+  _velocidadeSobeDesce: 2
+  _velocidadeGiro: 90
+  _cor: {r: 1, g: 0.82, b: 0.15, a: 1}
+  _customVisual: {fileID: 0}
+--- !u!1 &778000400 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 768843a56882af240aaa7909ec9b98f0, type: 3}
+  m_PrefabInstance: {fileID: 118936290}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &778000401
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000400}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.742, y: 6.742, z: 6.742}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &778000402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000400}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: caixa-01
+  _kind: caixa
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a caixa
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!1 &778000410 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b24820a9688e07543b6af9c6b9b5c9cb, type: 3}
+  m_PrefabInstance: {fileID: 1179054114}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &778000411
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000410}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.977, y: 3.977, z: 3.977}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &778000412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000410}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: caixa-02
+  _kind: caixa
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a caixa
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!1 &778000420 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: db68100f6df72d849bb604a12d32b2e8, type: 3}
+  m_PrefabInstance: {fileID: 1706819786}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &778000421
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000420}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 8.413, y: 8.413, z: 8.413}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &778000422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778000420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
+  _itemId: caixa-03
+  _kind: caixa
+  _isTool: 0
+  _pickupMessage: Aperte [E] para pegar a caixa
+  _prompt: {fileID: 771000001}
+  _pickupSound: {fileID: 0}
+  _pickupVolume: 1
+--- !u!65 &778000501
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566171210}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.4, y: 2.6, z: 2.3}
+  m_Center: {x: 0, y: 0, z: -1.04}
+--- !u!114 &778000502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566171210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ddd9a14725e16d439b47d9f5e939a28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.TaskDepositPoint
+  _slotId: slot-estante-almoxarifado
+  _acceptedKind: caixa
+  _taskType: shelve_boxes
+  _promptMessage: Aperte [E] para guardar a caixa na estante
+  _prompt: {fileID: 771000001}
+  _rejectionMessageSeconds: 3
+  _depositSound: {fileID: 8300000, guid: df683f146c10c2b43a92a6585c058ac0, type: 3}
+  _depositVolume: 1
+  _placedVisuals:
+  - {fileID: 778000602}
+  - {fileID: 778000612}
+  - {fileID: 778000622}
+--- !u!114 &778000503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566171210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0701cc895c01c45429936418fcacea4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DepositHighlight
+  _altura: 2.4
+  _tamanho: 0.18
+  _amplitudeSobeDesce: 0.1
+  _velocidadeSobeDesce: 2
+  _velocidadeGiro: 90
+  _cor: {r: 1, g: 0.82, b: 0.15, a: 1}
+  _customVisual: {fileID: 0}
+--- !u!1001 &778000600
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 101856330}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.22397192
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.903
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.278
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.599
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_Name
+      value: Caixa_Estante_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
+--- !u!4 &778000601 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &778000602 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &778000610
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 101856330}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.22397192
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.453
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.278
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.599
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_Name
+      value: Caixa_Estante_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
+--- !u!4 &778000611 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000610}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &778000612 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000610}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &778000620
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 101856330}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.22397192
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.22397193
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.003
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.278
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.599
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_Name
+      value: Caixa_Estante_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
+--- !u!4 &778000621 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000620}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &778000622 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
+  m_PrefabInstance: {fileID: 778000620}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &779882962
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20381,6 +21384,63 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 7166050396316604535, guid: 562dea507fa81aa4bbdb746388dd0a1d, type: 3}
+--- !u!1 &791000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 791000002}
+  - component: {fileID: 791000003}
+  m_Layer: 5
+  m_Name: HUD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &791000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &791000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7f3c2d94e1b4f6a8c0d5e2b1f9a0c11, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.UI.Hud.HudRoot
+  _theme: {fileID: 11400000, guid: c9f5e4fb6a3d4b8cae2f7a4d3b1c2e33, type: 2}
+  _sortingOrder: 100
+  _showClock: 1
+  _showMissionCard: 1
+  _showTeam: 1
+  _showToasts: 1
+  _showPrompt: 1
+  _showCarrySlot: 1
+  _showStamina: 1
+  _showKeyHints: 1
+  _showObjectiveMarker: 1
+  _showNetworkStatus: 1
+  _hideLegacyHud: 1
 --- !u!1001 &792731734
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22234,6 +23294,27 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ef1a07d08dfad2646a24425662a04f4b, type: 3}
   m_PrefabInstance: {fileID: 162868469}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &869155314
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 162868470}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &876931645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23584,13 +24665,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 945473704}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &945473702 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 945473701}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &945473703 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 945473701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &945473704
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945473703}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &947207416
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24356,109 +25466,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5.0380406, y: 2.112014, z: 2.0027163}
   m_Center: {x: 0, y: 1, z: 0.0013582705}
---- !u!1001 &973835186
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 484578604}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -20.011108
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 6.0558157
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: f4b241172fb0154479bb80c4ec0f9721, type: 2}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_Name
-      value: Parede_modular_2m (16)
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 973835189}
-  m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
---- !u!4 &973835187 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-  m_PrefabInstance: {fileID: 973835186}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &973835188 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-  m_PrefabInstance: {fileID: 973835186}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &973835189
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 973835188}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.0000005, y: 3, z: 0.100000024}
-  m_Center: {x: -1.0000002, y: 1.5, z: -0.050000012}
 --- !u!1001 &981136506
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39627,13 +40634,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1618342024}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &1618342022 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 1618342021}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1618342023 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 1618342021}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1618342024
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618342023}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &1619741705
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40601,109 +41637,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.4773621, y: 0.0019199658, z: 0.29350016}
   m_Center: {x: 2.220446e-16, y: 0.0009599828, z: 0.000000014901159}
---- !u!1001 &1656988624
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 484578604}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -20.011108
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 4.0558157
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: f4b241172fb0154479bb80c4ec0f9721, type: 2}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_Name
-      value: Parede_modular_2m (17)
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1656988627}
-  m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
---- !u!4 &1656988625 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-  m_PrefabInstance: {fileID: 1656988624}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1656988626 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
-  m_PrefabInstance: {fileID: 1656988624}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &1656988627
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1656988626}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.0000005, y: 3, z: 0.100000024}
-  m_Center: {x: -1.0000002, y: 1.5, z: -0.050000012}
 --- !u!1 &1659659604 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 562dea507fa81aa4bbdb746388dd0a1d, type: 3}
@@ -44212,13 +45145,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1851640456}
   m_SourcePrefab: {fileID: 100100000, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
 --- !u!4 &1851640454 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
   m_PrefabInstance: {fileID: 1851640453}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1851640455 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0613af8bd277b7844a97f25f536f26ca, type: 3}
+  m_PrefabInstance: {fileID: 1851640453}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1851640456
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1851640455}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3, z: 0.1}
+  m_Center: {x: -1, y: 1.5, z: -0.05}
 --- !u!1001 &1866314396
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -47217,6 +48179,10 @@ PrefabInstance:
       propertyPath: _staminaImage
       value: 
       objectReference: {fileID: 700000036}
+    - target: {fileID: 2283171128033327513, guid: fd585768979f79b45b23f438c5e6aced, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3521616022291983963, guid: fd585768979f79b45b23f438c5e6aced, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.53476
@@ -51329,943 +52295,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
   m_PrefabInstance: {fileID: 2144108329}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &791000001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 791000002}
-  - component: {fileID: 791000003}
-  m_Layer: 5
-  m_Name: HUD
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &791000002
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 791000001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &791000003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 791000001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7f3c2d94e1b4f6a8c0d5e2b1f9a0c11, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.UI.Hud.HudRoot
-  _theme: {fileID: 11400000, guid: c9f5e4fb6a3d4b8cae2f7a4d3b1c2e33, type: 2}
-  _sortingOrder: 100
-  _showClock: 1
-  _showMissionCard: 1
-  _showTeam: 1
-  _showToasts: 1
-  _showPrompt: 1
-  _showCarrySlot: 1
-  _showStamina: 1
-  _showKeyHints: 1
-  _showObjectiveMarker: 1
-  _showNetworkStatus: 1
-  _hideLegacyHud: 1
---- !u!65 &778000001
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 727708624}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.2, y: 1.6, z: 1.2}
-  m_Center: {x: 0, y: 0.75, z: 0}
---- !u!114 &778000002
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 727708624}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: ferramenta-vassoura
-  _kind: vassoura
-  _isTool: 1
-  _pickupMessage: Aperte [E] para pegar a vassoura
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!114 &778000101
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 185780720}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-terra-01
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer a terra
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000102
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 291397499}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-terra-02
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer a terra
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1893545738}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-terra-03
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer a terra
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000104
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 246464829}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-terra-04
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer a terra
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000105
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1354882294}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-chips-01
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer os chips
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000106
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 531686578}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-chips-02
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer os chips
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!114 &778000107
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1116949255}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d41f8a2b6c9e4f7a8b3d5e1c2a9f6b40, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DirtSpot
-  _itemId: sujeira-chips-03
-  _requiredKind: vassoura
-  _taskType: sweep_floor
-  _slotId: chao
-  _segundosParaLimpar: 1.8
-  _promptMessage: Segure [E] para varrer os chips
-  _promptSemFerramenta: Voce precisa da vassoura para limpar isso
-  _prompt: {fileID: 771000001}
-  _somLimpeza: {fileID: 8300000, guid: 1be2dac00cb96d7448452f1fa4a599f1, type: 3}
-  _volume: 1
---- !u!65 &778000201
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1641821104}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 80, y: 80, z: 80}
-  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
---- !u!114 &778000202
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1641821104}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: lata-01
-  _kind: lata
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a lata
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!65 &778000203
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1126169482}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 80, y: 80, z: 80}
-  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
---- !u!114 &778000204
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1126169482}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: lata-02
-  _kind: lata
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a lata
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!65 &778000205
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 504051936}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 80, y: 80, z: 80}
-  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
---- !u!114 &778000206
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 504051936}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: lata-03
-  _kind: lata
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a lata
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!65 &778000207
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 827919198}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 80, y: 80, z: 80}
-  m_Center: {x: 0.017738346, y: -0.009004474, z: 3.3094618}
---- !u!114 &778000208
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 827919198}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: lata-04
-  _kind: lata
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a lata
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!1 &778000300 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1956597881070382525, guid: 5fab3d9a08a16ed429bbc510962997d8, type: 3}
-  m_PrefabInstance: {fileID: 82294523}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &778000301
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000300}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2, y: 3, z: 3.5}
-  m_Center: {x: 0, y: 1.2, z: 0}
---- !u!114 &778000302
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000300}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ddd9a14725e16d439b47d9f5e939a28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.TaskDepositPoint
-  _slotId: slot-maquina-vendas
-  _acceptedKind: lata
-  _taskType: return_cans
-  _promptMessage: "Aperte [E] para colocar a lata na m\xE1quina"
-  _prompt: {fileID: 771000001}
-  _rejectionMessageSeconds: 3
-  _depositSound: {fileID: 8300000, guid: 3edd11fad3a2ffc4b9767bdb3f07fc2b, type: 3}
-  _depositVolume: 1
-  _placedVisuals: []
---- !u!114 &778000303
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000300}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0701cc895c01c45429936418fcacea4f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DepositHighlight
-  _altura: 2.1
-  _tamanho: 0.18
-  _amplitudeSobeDesce: 0.1
-  _velocidadeSobeDesce: 2
-  _velocidadeGiro: 90
-  _cor: {r: 1, g: 0.82, b: 0.15, a: 1}
-  _customVisual: {fileID: 0}
---- !u!1 &778000400 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 768843a56882af240aaa7909ec9b98f0, type: 3}
-  m_PrefabInstance: {fileID: 118936290}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &778000401
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000400}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 6.742, y: 6.742, z: 6.742}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &778000402
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000400}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: caixa-01
-  _kind: caixa
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a caixa
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!1 &778000410 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b24820a9688e07543b6af9c6b9b5c9cb, type: 3}
-  m_PrefabInstance: {fileID: 1179054114}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &778000411
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000410}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.977, y: 3.977, z: 3.977}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &778000412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000410}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: caixa-02
-  _kind: caixa
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a caixa
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!1 &778000420 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: db68100f6df72d849bb604a12d32b2e8, type: 3}
-  m_PrefabInstance: {fileID: 1706819786}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &778000421
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000420}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 8.413, y: 8.413, z: 8.413}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &778000422
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 778000420}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91c3e3a6c17a61744b1e2607dd1e3ef9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.CarryableItem
-  _itemId: caixa-03
-  _kind: caixa
-  _isTool: 0
-  _pickupMessage: Aperte [E] para pegar a caixa
-  _prompt: {fileID: 771000001}
-  _pickupSound: {fileID: 0}
-  _pickupVolume: 1
---- !u!1001 &778000600
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 101856330}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.22397192
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -26.903
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.278
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.599
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_Name
-      value: Caixa_Estante_01
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
---- !u!4 &778000601 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000600}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &778000602 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000600}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &778000610
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 101856330}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.22397192
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -26.453
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.278
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.599
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_Name
-      value: Caixa_Estante_02
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
---- !u!4 &778000611 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000610}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &778000612 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000610}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &778000620
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 101856330}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.22397192
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.22397193
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -26.003
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.278
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.599
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_Name
-      value: Caixa_Estante_03
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: a275092847f3c684eab24129010b43ce, type: 3}
---- !u!4 &778000621 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000620}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &778000622 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a275092847f3c684eab24129010b43ce, type: 3}
-  m_PrefabInstance: {fileID: 778000620}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &778000501
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 566171210}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.4, y: 2.6, z: 2.3}
-  m_Center: {x: 0, y: 0, z: -1.04}
---- !u!114 &778000502
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 566171210}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ddd9a14725e16d439b47d9f5e939a28, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.TaskDepositPoint
-  _slotId: slot-estante-almoxarifado
-  _acceptedKind: caixa
-  _taskType: shelve_boxes
-  _promptMessage: Aperte [E] para guardar a caixa na estante
-  _prompt: {fileID: 771000001}
-  _rejectionMessageSeconds: 3
-  _depositSound: {fileID: 8300000, guid: df683f146c10c2b43a92a6585c058ac0, type: 3}
-  _depositVolume: 1
-  _placedVisuals:
-  - {fileID: 778000602}
-  - {fileID: 778000612}
-  - {fileID: 778000622}
---- !u!114 &778000503
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 566171210}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0701cc895c01c45429936418fcacea4f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.Interactions.DepositHighlight
-  _altura: 2.4
-  _tamanho: 0.18
-  _amplitudeSobeDesce: 0.1
-  _velocidadeSobeDesce: 2
-  _velocidadeGiro: 90
-  _cor: {r: 1, g: 0.82, b: 0.15, a: 1}
-  _customVisual: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

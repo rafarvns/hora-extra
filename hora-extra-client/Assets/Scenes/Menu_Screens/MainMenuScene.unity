@@ -242,15 +242,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d85faf76ee778f4b997a3156aee13c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.UI.MainMenuController
-  btnGoToRegister: {fileID: 383352276}
-  btnGoToLogin: {fileID: 1364644931}
-  btnGoToLobby: {fileID: 744730799}
-  btnGuestPlay: {fileID: 1067161952}
-  registerSceneName: CreateAccountScene
-  loginSceneName: LoginScene
-  lobbySceneName: LobbyScene
-  guestGameSceneName: SCN_FirstFloor
-  userNameText: {fileID: 542838283}
 --- !u!1 &383352274
 GameObject:
   m_ObjectHideFlags: 0
@@ -1159,7 +1150,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HoraExtra.UI.Menu.MainMenuRoot
   _theme: {fileID: 11400000, guid: c9f5e4fb6a3d4b8cae2f7a4d3b1c2e33, type: 2}
-  _guestGameScene: SCN_FirstFloor
   _hideLegacyMenu: 1
   _clickSound: {fileID: 8300000, guid: f7634a08349a81f4886a842aa7a6587d, type: 3}
 --- !u!1 &924381941
